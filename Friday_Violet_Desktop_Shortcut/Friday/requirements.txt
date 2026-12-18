@@ -1,0 +1,19 @@
+faster-whisper
+sounddevice
+numpy
+pyttsx3
+requests
+pillow
+opencv-python-headless
+icalendar
+recurring-ical-events
+# Voice ID (resemblyzer's own dependencies; resemblyzer itself is installed by run.bat)
+torch
+librosa
+scipy
+webrtcvad-wheels
+psutil
+pypdf
+python-docx
+openpyxl
+python-pptx
